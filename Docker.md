@@ -1,8 +1,6 @@
-# Docker
+# Configuration
 
-## Configuration
+# Building
 
-## Building
-
-## Running
+# Running
 
